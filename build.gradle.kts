@@ -10,7 +10,7 @@ plugins {
 }
 
 group = "io.github.acopier"
-version = "4.2"
+version = "5.0"
 val mcVersion = "1.21.4"
 
 repositories {
