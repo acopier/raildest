@@ -21,7 +21,7 @@ class ProjectMiniMessageTranslator(miniMessage: MiniMessage) : MiniMessageTransl
             if (bundle.containsKey(key)) {
                 return "${bundle.getString(key)}"
             }
-        } catch (error: MissingResourceException) {
+        } catch (_: MissingResourceException) {
             val bundle = ResourceBundle.getBundle("locale.messages", Locale.ENGLISH)
             if (bundle.containsKey(key)) {
                 return "${bundle.getString(key)}"
